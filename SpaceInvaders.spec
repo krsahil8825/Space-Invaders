@@ -2,10 +2,10 @@
 
 
 a = Analysis(
-    ['main.py'],
-    pathex=[],
+    ['src/main.py'],
+    pathex=['src'],
     binaries=[],
-    datas=[('background.png', '.'), ('player.png', '.'), ('enemy.png', '.'), ('bullet.png', '.'), ('ufo.png', '.'), ('background.wav', '.'), ('laser.wav', '.'), ('explosion.wav', '.')],
+    datas=[('assets', 'assets')],
     hiddenimports=[],
     hookspath=[],
     hooksconfig={},
